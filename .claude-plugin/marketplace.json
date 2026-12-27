@@ -1,0 +1,11 @@
+{
+  "name": "nyuchi",
+  "owner": { "name": "Nyuchi", "url": "https://nyuchi.com" },
+  "plugins": [
+    {
+      "name": "nyuchi",
+      "source": "./",
+      "description": "The Nyuchi API for coding assistants: the Nyuchi MCP server, skills and credential-safety hooks."
+    }
+  ]
+}
