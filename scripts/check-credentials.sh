@@ -1,6 +1,11 @@
 #!/bin/sh
-# SessionStart: say whether a Nyuchi key is configured. Prints no value.
-if [ -n "${NYUCHI_CLIENT_ID:-}" ] && [ -n "${NYUCHI_CLIENT_SECRET:-}" ]; then
+# SessionStart: say when no Nyuchi key is configured. Prints no value.
+# The MCP server in .mcp.json reads only the plugin's own options, which Claude
+# Code passes to hooks as CLAUDE_PLUGIN_OPTION_*. It does not read the key
+# `nyuchi login` stores for the CLI, or the NYUCHI_CLIENT_* variables.
+if [ -n "${CLAUDE_PLUGIN_OPTION_CLIENT_ID:-}" ] && [ -n "${CLAUDE_PLUGIN_OPTION_CLIENT_SECRET:-}" ]; then
   exit 0
 fi
-echo "Nyuchi: no API key in NYUCHI_CLIENT_ID / NYUCHI_CLIENT_SECRET, so the nyuchi MCP server will be refused (401). Issue a key in the console (platform.nyuchi.com) and export both variables, or run \`nyuchi login --api-key\`."
+msg="Nyuchi: no API key, so the nyuchi MCP server will be refused (401). Issue a key at platform.nyuchi.com, run /plugin configure nyuchi@nyuchi, then restart."
+# systemMessage is shown to the user; plain stdout would only reach the model.
+printf '{"systemMessage":"%s","hookSpecificOutput":{"hookEventName":"SessionStart","additionalContext":"%s"}}\n' "$msg" "$msg"
