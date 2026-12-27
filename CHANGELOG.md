@@ -17,6 +17,8 @@
 
 ### Fixed
 
+- The guard also blocks the console's `nyuchi-credentials-*.json` download, and
+  judges "inside the project" from the project root.
 - The credential guard now covers shell commands and notebooks, lets you remove
   a leaked key or list the credentials file in `.gitignore`, and matches the real
   key shape.

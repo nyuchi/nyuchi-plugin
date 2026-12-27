@@ -18,6 +18,8 @@ expect() { # expect <exit code> <hook input>
 k=nys_0123456789abcdef0123456789abcdef0123456789abcdef  # fake, real shape
 expect 2 '{"cwd":"/repo","tool_input":{"file_path":"/repo/nyuchi-credentials.json","content":"{}"}}'
 expect 2 '{"tool_input":{"file_path":"nyuchi-credentials.json","content":"{}"}}'
+expect 2 '{"cwd":"/repo","tool_input":{"file_path":"/repo/nyuchi-credentials-acme-key1.json","content":"{}"}}'
+CLAUDE_PROJECT_DIR=/repo expect 2 '{"cwd":"/repo/src","tool_input":{"file_path":"/repo/nyuchi-credentials.json","content":"{}"}}'
 expect 2 "{\"tool_input\":{\"file_path\":\"/repo/.env\",\"new_string\":\"S=$k\"}}"
 expect 2 "{\"tool_input\":{\"content\":\"nyas_0123456789abcdef0123456789abcdef0123456789abcdef\"}}"
 expect 2 "{\"tool_name\":\"Bash\",\"tool_input\":{\"command\":\"echo $k > .env\"}}"
