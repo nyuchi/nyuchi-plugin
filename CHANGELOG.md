@@ -12,6 +12,8 @@
 
 - The `nyuchi` plugin, moved from nyuchi-mcp, with two skills from nyuchi-skills (#1).
 - A privacy policy link, and CI checks for plugin validation and version bumps.
+- Newer skills from nyuchi-skills, with a `check-key.sh` script that proves a key
+  works.
 
 ### Fixed
 
