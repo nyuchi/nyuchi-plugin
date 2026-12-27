@@ -1,0 +1,10 @@
+{
+  "name": "nyuchi",
+  "description": "The Nyuchi API for agents: the Nyuchi MCP server (search, execute, documentation, whoami, help), skills, and credential-safety hooks.",
+  "version": "0.1.0",
+  "author": { "name": "Nyuchi", "url": "https://nyuchi.com" },
+  "homepage": "https://github.com/nyuchi/nyuchi-plugin",
+  "repository": "https://github.com/nyuchi/nyuchi-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["mcp", "nyuchi", "api", "africa"]
+}
