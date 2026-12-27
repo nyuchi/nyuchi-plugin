@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Added
+
+- A privacy policy link, and CI checks for plugin validation and version bumps.
+
 ### Changed
 
 - The plugin asks for the API key itself (`userConfig`) instead of reading

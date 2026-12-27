@@ -31,7 +31,7 @@ esac
 if printf '%s' "$input" |
   sed -E 's/"old_string"[[:space:]]*:[[:space:]]*"([^"\\]|\\.)*"//g' |
   grep -Eq '(nys|nyas)_[0-9a-fA-F]{32,}'; then
-  echo "Blocked: this contains what looks like a Nyuchi client secret. Read it from NYUCHI_CLIENT_SECRET instead of putting the key in a file or command." >&2
+  echo "Blocked: this contains what looks like a Nyuchi client secret. Keep the key out of files and commands: give it to /plugin configure, or read it from an environment variable." >&2
   exit 2
 fi
 exit 0
