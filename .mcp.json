@@ -4,8 +4,8 @@
       "type": "http",
       "url": "https://mcp.nyuchi.com/mcp",
       "headers": {
-        "X-Client-Id": "${NYUCHI_CLIENT_ID}",
-        "X-Client-Secret": "${NYUCHI_CLIENT_SECRET}"
+        "X-Client-Id": "${user_config.client_id}",
+        "X-Client-Secret": "${user_config.client_secret}"
       }
     }
   }

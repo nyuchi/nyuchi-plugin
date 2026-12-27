@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+### Changed
+
+- The plugin asks for the API key itself (`userConfig`) instead of reading
+  `NYUCHI_CLIENT_ID` and `NYUCHI_CLIENT_SECRET`. If you set those, run
+  `/plugin configure nyuchi@nyuchi` once.
+
 ### Added
 
 - The `nyuchi` plugin, moved from nyuchi-mcp, with two skills from nyuchi-skills (#1).
