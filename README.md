@@ -5,7 +5,8 @@ The Nyuchi plugin for coding assistants. One install gives you:
 - the Nyuchi MCP server (`https://mcp.nyuchi.com/mcp`),
 - the skills from [nyuchi-skills](https://github.com/nyuchi/nyuchi-skills),
 - the `/nyuchi:nyuchi` command,
-- hooks that warn when no key is set and block writing a key into a project.
+- hooks that warn when no key is set and stop accidental writes of a key into a
+  project.
 
 ## Install (Claude Code)
 
@@ -15,7 +16,8 @@ The Nyuchi plugin for coding assistants. One install gives you:
 ```
 
 Issue an API key in the console (platform.nyuchi.com) and export
-`NYUCHI_CLIENT_ID` and `NYUCHI_CLIENT_SECRET`.
+`NYUCHI_CLIENT_ID` and `NYUCHI_CLIENT_SECRET` before starting Claude Code. The
+MCP server reads only these two; a key saved by `nyuchi login` is for the CLI.
 
 **Not ready for outside users yet:** this repository is private, and
 `mcp.nyuchi.com` did not resolve when last checked (2026-12-27).

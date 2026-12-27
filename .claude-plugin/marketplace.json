@@ -1,5 +1,6 @@
 {
   "name": "nyuchi",
+  "description": "Plugins from Nyuchi for coding assistants.",
   "owner": { "name": "Nyuchi", "url": "https://nyuchi.com" },
   "plugins": [
     {
