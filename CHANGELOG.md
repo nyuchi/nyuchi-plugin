@@ -19,6 +19,8 @@
 
 ### Fixed
 
+- Skills say what a failed or "Connected" MCP server means before a key is set
+  or checked.
 - The key options default to empty, so Cowork no longer drops the MCP server for
   referencing an option with no value. Signing in there still needs OAuth on the
   server.
