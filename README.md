@@ -23,8 +23,9 @@ The MCP server reads only that setting. The `NYUCHI_CLIENT_*` variables, a
 downloaded credentials file and `nyuchi login` are for code, curl and the CLI,
 so the skills' `check-key.sh` checks those, not the key the MCP server holds.
 
-**Not ready for outside users yet:** this repository is private, and
-`mcp.nyuchi.com` did not resolve when last checked (2026-12-27).
+**New:** this repository is public and `mcp.nyuchi.com` is live (checked
+2026-12-28). We have not yet tested a full install with a real API key. If
+something fails, please [open an issue](https://github.com/nyuchi/nyuchi-plugin/issues).
 
 ## Skills are copies
 
