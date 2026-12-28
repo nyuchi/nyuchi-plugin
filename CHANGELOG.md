@@ -14,6 +14,8 @@
 - A privacy policy link, and CI checks for plugin validation and version bumps.
 - Newer skills from nyuchi-skills, with a `check-key.sh` script that proves a key
   works.
+- Skills tell plugin users to run `/plugin configure nyuchi@nyuchi`, and
+  `check-key.sh` is stricter.
 
 ### Fixed
 
