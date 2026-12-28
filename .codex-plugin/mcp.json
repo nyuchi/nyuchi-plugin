@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "nyuchi": {
+      "url": "https://mcp.nyuchi.com/mcp",
+      "env_http_headers": {
+        "X-Client-Id": "NYUCHI_CLIENT_ID",
+        "X-Client-Secret": "NYUCHI_CLIENT_SECRET"
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "nyuchi",
+  "version": "0.2.2",
+  "description": "Nyuchi API skills and MCP tools for coding assistants.",
+  "author": {
+    "name": "Nyuchi",
+    "url": "https://nyuchi.com"
+  },
+  "license": "Apache-2.0",
+  "skills": "./skills/",
+  "mcpServers": "./.codex-plugin/mcp.json"
+}
