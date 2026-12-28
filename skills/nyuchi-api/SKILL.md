@@ -21,6 +21,10 @@ The Nyuchi MCP is a small code-mode surface over api.nyuchi.com. Five read-only 
 4. `whoami`: the signed-in identity the API sees. It is not a key check: it can fail for a good key.
 5. `help`: the short guide.
 
+If the tools are missing or the server will not connect, `nyuchi-get-started`
+says why; meanwhile use the CLI or plain HTTP. A connected server has not
+checked the key, so the first 401 may come from a call.
+
 Rules:
 
 - The key is the user's own and is forwarded on every call. Never ask for it in chat, never write it to a file, never print it. If a call returns 401 the key is wrong, expired or revoked; 403 means its scopes do not cover that operation. The user issues keys in the console (platform.nyuchi.com).
