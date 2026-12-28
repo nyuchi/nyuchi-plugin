@@ -15,11 +15,13 @@ The Nyuchi plugin for coding assistants. One install gives you:
 /plugin install nyuchi@nyuchi
 ```
 
-Issue an API key in the console (platform.nyuchi.com). Claude Code asks for the
-client ID and secret when you enable the plugin, or run
-`/plugin configure nyuchi@nyuchi`, then restart. The secret goes to Claude
-Code's credential store, not into a settings file. The MCP server does not read
-the `NYUCHI_CLIENT_*` variables or a key saved by `nyuchi login`.
+Issue an API key in the console (platform.nyuchi.com), run
+`/plugin configure nyuchi@nyuchi` with its client ID and secret, then restart.
+The secret goes to Claude Code's credential store, not into a settings file.
+
+The MCP server reads only that setting. The `NYUCHI_CLIENT_*` variables, a
+downloaded credentials file and `nyuchi login` are for code, curl and the CLI,
+so the skills' `check-key.sh` checks those, not the key the MCP server holds.
 
 **Not ready for outside users yet:** this repository is private, and
 `mcp.nyuchi.com` did not resolve when last checked (2026-12-27).
