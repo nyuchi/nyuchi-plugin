@@ -1,12 +1,15 @@
 ---
 name: nyuchi-api
 description: "Use when the user wants data from the Nyuchi API (api.nyuchi.com): places, events, news, weather and the rest of the platform. Finds the operation, reads its documentation and runs reads over the nyuchi MCP server, the nyuchi CLI or plain HTTP."
+license: Apache-2.0
+compatibility: Needs network access to api.nyuchi.com, and the nyuchi MCP server, the nyuchi CLI or curl and jq.
 ---
 
 # Nyuchi API
 
 Use the first of these that is there: the `nyuchi` MCP tools, the `nyuchi` CLI
-on the PATH, or plain HTTP (below).
+on the PATH, or plain HTTP (below). The CLI needs a key even to search. With no
+key, use plain HTTP for public reads, or follow `nyuchi-get-started`.
 
 ## MCP
 
