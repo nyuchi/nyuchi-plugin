@@ -19,6 +19,9 @@
 
 ### Fixed
 
+- The key options default to empty, so Cowork no longer drops the MCP server for
+  referencing an option with no value. Signing in there still needs OAuth on the
+  server.
 - The guard also blocks the console's `nyuchi-credentials-*.json` download, and
   judges "inside the project" from the project root.
 - The credential guard now covers shell commands and notebooks, lets you remove

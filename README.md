@@ -27,6 +27,17 @@ so the skills' `check-key.sh` checks those, not the key the MCP server holds.
 2026-12-28). We have not yet tested a full install with a real API key. If
 something fails, please [open an issue](https://github.com/nyuchi/nyuchi-plugin/issues).
 
+## Claude app and Cowork
+
+Add the marketplace under Customize, Plugins, Add marketplace, with
+`nyuchi/nyuchi-plugin`. The skills work. The MCP server **cannot connect there
+yet**: the app does not ask for a plugin's API key, and `mcp.nyuchi.com` does not
+offer sign-in (OAuth) so far.
+
+In Claude Code without a key, the server also shows "Failed to connect" until you
+run `/plugin configure`. "Connected" only means a key was sent, not that it is
+valid.
+
 ## Skills are copies
 
 `skills/` is copied from `nyuchi-skills` at the commit in `skills.commit`. Do
