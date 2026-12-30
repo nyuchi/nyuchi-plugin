@@ -1,23 +1,35 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "author": { "name": "Nyuchi", "url": "https://nyuchi.com" },
+  "author": {
+    "name": "Nyuchi Africa",
+    "url": "https://www.nyuchi.com"
+  },
   "description": "Nyuchi API skills and MCP tools for coding assistants.",
   "extensions": {
     "com.openai": {
       "interface": {
-        "developerName": "Nyuchi",
+        "developerName": "Nyuchi Africa",
         "displayName": "Nyuchi",
         "shortDescription": "Nyuchi API skills and tools",
-        "longDescription": "Search the Nyuchi API catalogue and run permitted read-only queries for places, events, news and weather.",
-        "category": "Other",
-        "capabilities": []
+        "longDescription": "Explore public Nyuchi platform skills without signing in. Connect with your Nyuchi account to search the API catalogue and run permitted read-only queries for places, events, news and weather. MCP uses account OAuth, not developer API keys.",
+        "category": "Developer Tools",
+        "capabilities": [],
+        "websiteURL": "https://www.nyuchi.com/products/api-platform",
+        "supportURL": "https://www.nyuchi.com/contact",
+        "privacyPolicyURL": "https://www.nyuchi.com/legal/privacy",
+        "termsOfServiceURL": "https://www.nyuchi.com/legal/terms"
       }
     }
   },
-  "homepage": "https://platform.nyuchi.com",
+  "homepage": "https://www.nyuchi.com/products/api-platform",
   "license": "Apache-2.0",
   "name": "nyuchi",
   "repository": "https://github.com/nyuchi/nyuchi-plugin",
-  "version": "0.3.0",
-  "keywords": ["mcp", "nyuchi", "api", "africa"]
+  "version": "0.4.0",
+  "keywords": [
+    "mcp",
+    "nyuchi",
+    "api",
+    "africa"
+  ]
 }
