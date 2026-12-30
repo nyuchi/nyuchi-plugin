@@ -21,6 +21,8 @@
     "websiteURL": "https://www.nyuchi.com/products/api-platform",
     "supportURL": "https://www.nyuchi.com/contact",
     "privacyPolicyURL": "https://www.nyuchi.com/legal/privacy",
-    "termsOfServiceURL": "https://www.nyuchi.com/legal/terms"
+    "termsOfServiceURL": "https://www.nyuchi.com/legal/terms",
+    "logo": "./assets/nyuchi.png",
+    "composerIcon": "./assets/nyuchi.png"
   }
 }

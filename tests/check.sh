@@ -39,4 +39,10 @@ jq -e -s 'map(.version) | unique | length == 1' plugin.json .claude-plugin/plugi
 # The portable package and compatibility overlay must agree on listing ownership and links.
 jq -e '.extensions["com.openai"].interface as $i | .author.name == "Nyuchi Africa" and $i.developerName == "Nyuchi Africa" and $i.category == "Developer Tools" and ($i.websiteURL | startswith("https://")) and ($i.supportURL | startswith("https://")) and ($i.privacyPolicyURL | startswith("https://")) and ($i.termsOfServiceURL | startswith("https://"))' plugin.json >/dev/null
 jq -e -s '.[0].extensions["com.openai"].interface == .[1].interface and .[0].author == .[1].author and .[0].author == .[2].author' plugin.json .codex-plugin/plugin.json .claude-plugin/plugin.json >/dev/null
+test -f assets/nyuchi.png
+jq -e '.extensions["com.openai"].interface | .logo == "./assets/nyuchi.png" and .composerIcon == "./assets/nyuchi.png"' plugin.json >/dev/null
+# Preserve the official platform icon byte-for-byte.
+printf '%s  %s\n' 'cbe457e4a8b2831a7866085a60ce5fb1f81dcded' assets/nyuchi.png | while read -r expected path; do
+  [ "$(git hash-object "$path")" = "$expected" ]
+done
 echo "plugin ok"
