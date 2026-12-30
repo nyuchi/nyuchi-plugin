@@ -1,46 +1,45 @@
 # nyuchi-plugin
 
-The Nyuchi plugin for coding assistants. One install gives you:
+Nyuchi's plugin for coding assistants contains two public skills and the Nyuchi MCP server.
 
-- the Nyuchi MCP server (`https://mcp.nyuchi.com/mcp`),
-- the skills from [nyuchi-skills](https://github.com/nyuchi/nyuchi-skills),
-- the `/nyuchi:nyuchi` command,
-- a hook that stops accidental writes of a key into a project.
+- Public skills: `nyuchi-api` and `nyuchi-get-started`, usable without sign-in.
+- MCP: `https://mcp.nyuchi.com/mcp` (OAuth-only; sign in with your Nyuchi account).
+- The `/nyuchi:nyuchi` command and credential-safety hook for Claude Code.
 
-## Install (Claude Code)
+## Claude Code
 
 ```text
 /plugin marketplace add nyuchi/nyuchi-plugin
 /plugin install nyuchi@nyuchi
 ```
 
-Restart, then open `/mcp`, choose `nyuchi` and sign in with your Nyuchi account.
-Your browser asks you to approve access, and Claude Code gets and renews its own
-token. There is no key to create or paste. Sign in once at platform.nyuchi.com
-first if you do not have an account yet.
+Restart, open `/mcp`, choose `nyuchi` and sign in with your Nyuchi account.
+The client manages its own OAuth token. No API key is needed or accepted by
+the MCP plugin. Remove old client-key settings rather than reusing them.
 
-## Using an API key instead
+## Codex and ChatGPT
 
-For scripts and machines with no browser, issue a key in the console
-(platform.nyuchi.com), run `/plugin configure nyuchi@nyuchi` with its client ID
-and secret, then restart. The secret goes to Claude Code's credential store, not
-into a settings file. A key that is set is used in place of signing in.
-
-The MCP server reads only that setting. The `NYUCHI_CLIENT_*` variables, a
-downloaded credentials file and `nyuchi login` are for code, curl and the CLI,
-so the skills' `check-key.sh` checks those, not the key the MCP server holds.
-"Connected" with a key only means a key was sent, not that it is valid.
+Use the GitHub marketplace for Codex or the portable `plugin.json` and
+`mcp.json` package for ChatGPT. Connect to the MCP using account OAuth. The
+public skills and API documentation are available independently of sign-in.
 
 ## Claude app and Cowork
 
 Add the marketplace under Customize, Plugins, Add marketplace, with
-`nyuchi/nyuchi-plugin`, then sign in when the app asks.
+`nyuchi/nyuchi-plugin`, then sign in when asked.
+
+## Direct API developer access
+
+The API and CLI are separate from MCP. Developers who need protected direct
+API calls should follow https://api.nyuchi.com/AUTH.md. Do not configure a
+developer API key in the MCP plugin.
 
 ## Skills are copies
 
-`skills/` is copied from `nyuchi-skills` at the commit in `skills.commit`. Do
-not edit it here. To update: `scripts/sync-skills.sh ../nyuchi-skills`, then
-raise the version in `.claude-plugin/plugin.json`. Check with `./tests/check.sh`.
+`skills/` is copied from [nyuchi-skills](https://github.com/nyuchi/nyuchi-skills)
+at the commit in `skills.commit`. Do not edit it here. To update, run
+`scripts/sync-skills.sh ../nyuchi-skills` and bump all plugin manifest versions.
+Check with `./tests/check.sh`.
 
 ## Licence
 

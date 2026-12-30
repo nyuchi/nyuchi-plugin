@@ -6,7 +6,7 @@ cd "$(dirname "$0")/.."
 find skills -type f | LC_ALL=C sort | xargs sha256sum | diff - skills.lock \
   || { echo "skills/ differs from skills.lock: change nyuchi-skills, then sync" >&2; exit 1; }
 
-for f in .claude-plugin/plugin.json .claude-plugin/marketplace.json .mcp.json hooks/hooks.json; do
+for f in .claude-plugin/plugin.json .claude-plugin/marketplace.json .mcp.json .codex-plugin/plugin.json .codex-plugin/mcp.json plugin.json mcp.json hooks/hooks.json; do
   jq empty "$f"
 done
 
@@ -29,6 +29,11 @@ expect 0 '{"cwd":"/repo","tool_input":{"file_path":"/repo/.gitignore","content":
 expect 0 '{"cwd":"/repo","tool_input":{"file_path":"/home/u/.config/nyuchi/nyuchi-credentials.json","content":"{}"}}'
 expect 0 '{"tool_input":{"content":"let companys_registered_total = 1; // nys_ prefix docs"}}'
 
-# No key by default: the client then signs the person in.
-jq -e '[.userConfig[].default] == ["", ""]' .claude-plugin/plugin.json >/dev/null
+# All MCP profiles are OAuth-only; no static credential configuration.
+jq -e 'has("userConfig") | not' .claude-plugin/plugin.json >/dev/null
+for f in .mcp.json .codex-plugin/mcp.json; do
+  jq -e '.mcpServers.nyuchi | .url == "https://mcp.nyuchi.com/mcp" and ((has("headers") or has("env_http_headers")) | not)' "$f" >/dev/null
+done
+jq -e '.mcpServers.nyuchi | .url == "https://mcp.nyuchi.com/mcp" and .extensions["com.openai"].auth.type == "oauth" and (has("headers") | not)' mcp.json >/dev/null
+jq -e -s 'map(.version) | unique | length == 1' plugin.json .claude-plugin/plugin.json .codex-plugin/plugin.json >/dev/null
 echo "plugin ok"

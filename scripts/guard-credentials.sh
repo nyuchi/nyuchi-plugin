@@ -32,7 +32,7 @@ esac
 if printf '%s' "$input" |
   sed -E 's/"old_string"[[:space:]]*:[[:space:]]*"([^"\\]|\\.)*"//g' |
   grep -Eq '(nys|nyas)_[0-9a-fA-F]{32,}'; then
-  echo "Blocked: this contains what looks like a Nyuchi client secret. Keep the key out of files and commands: give it to /plugin configure nyuchi@nyuchi (code outside this plugin can read NYUCHI_CLIENT_SECRET from the environment)." >&2
+  echo "Blocked: this contains what looks like a Nyuchi client secret. Keep the key out of files and commands: use Nyuchi account OAuth for MCP; direct API developer keys belong only in an authorized local credential store." >&2
   exit 2
 fi
 exit 0

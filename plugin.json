@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Nyuchi",
+    "url": "https://nyuchi.com"
+  },
+  "description": "Nyuchi API skills and MCP tools for coding assistants.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "developerName": "Nyuchi",
+        "displayName": "Nyuchi",
+        "shortDescription": "Nyuchi API skills and tools",
+        "longDescription": "Search the Nyuchi API catalogue and run permitted read-only queries for places, events, news and weather.",
+        "category": "Other",
+        "capabilities": []
+      }
+    }
+  },
+  "homepage": "https://platform.nyuchi.com",
+  "license": "Apache-2.0",
+  "name": "nyuchi",
+  "repository": "https://github.com/nyuchi/nyuchi-plugin",
+  "version": "0.3.0",
+  "keywords": [
+    "mcp",
+    "nyuchi",
+    "api",
+    "africa"
+  ]
+}

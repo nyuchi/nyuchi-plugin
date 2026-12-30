@@ -4,11 +4,7 @@
 
 ### Changed
 
-- You sign in with your Nyuchi account, and Claude Code gets its own token. An
-  API key is now optional, for scripts. The missing-key warning is gone (#5).
-- The plugin asks for the API key itself (`userConfig`) instead of reading
-  `NYUCHI_CLIENT_ID` and `NYUCHI_CLIENT_SECRET`. If you set those, run
-  `/plugin configure nyuchi@nyuchi` once.
+- The MCP uses Nyuchi account OAuth only. The two public skills remain usable without sign-in; developer API keys are a separate direct API workflow (#5).
 
 ### Added
 
