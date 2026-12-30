@@ -36,4 +36,7 @@ for f in .mcp.json .codex-plugin/mcp.json; do
 done
 jq -e '.mcpServers.nyuchi | .url == "https://mcp.nyuchi.com/mcp" and .extensions["com.openai"].auth.type == "oauth" and (has("headers") | not)' mcp.json >/dev/null
 jq -e -s 'map(.version) | unique | length == 1' plugin.json .claude-plugin/plugin.json .codex-plugin/plugin.json >/dev/null
+# The portable package and compatibility overlay must agree on listing ownership and links.
+jq -e '.extensions["com.openai"].interface as $i | .author.name == "Nyuchi Africa" and $i.developerName == "Nyuchi Africa" and $i.category == "Developer Tools" and ($i.websiteURL | startswith("https://")) and ($i.supportURL | startswith("https://")) and ($i.privacyPolicyURL | startswith("https://")) and ($i.termsOfServiceURL | startswith("https://"))' plugin.json >/dev/null
+jq -e -s '.[0].extensions["com.openai"].interface == .[1].interface and .[0].author == .[1].author and .[0].author == .[2].author' plugin.json .codex-plugin/plugin.json .claude-plugin/plugin.json >/dev/null
 echo "plugin ok"
