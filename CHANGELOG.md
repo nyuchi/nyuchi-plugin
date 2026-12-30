@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Declare the verified Nyuchi OAuth authorization, token and dynamic registration endpoints in the portable and Codex packages; test endpoint parity without storing credentials (#5).
+
 - Attribute the plugin to Nyuchi Africa and add verified website, support, privacy and terms links. Use Developer Tools as the listing category.
 
 ### Changed
