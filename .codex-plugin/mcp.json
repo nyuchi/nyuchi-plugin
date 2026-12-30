@@ -1,7 +1,20 @@
 {
   "mcpServers": {
     "nyuchi": {
-      "url": "https://mcp.nyuchi.com/mcp"
+      "url": "https://mcp.nyuchi.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://accounts.nyuchi.com/oauth2/authorize",
+            "tokenUrl": "https://accounts.nyuchi.com/oauth2/token",
+            "registrationUrl": "https://accounts.nyuchi.com/oauth2/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
     }
   }
 }

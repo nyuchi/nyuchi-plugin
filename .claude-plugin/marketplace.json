@@ -1,7 +1,10 @@
 {
   "name": "nyuchi",
   "description": "Plugins from Nyuchi for coding assistants.",
-  "owner": { "name": "Nyuchi", "url": "https://nyuchi.com" },
+  "owner": {
+    "name": "Nyuchi Africa",
+    "url": "https://www.nyuchi.com"
+  },
   "plugins": [
     {
       "name": "nyuchi",
