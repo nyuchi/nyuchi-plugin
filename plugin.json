@@ -28,10 +28,5 @@
   "name": "nyuchi",
   "repository": "https://github.com/nyuchi/nyuchi-plugin",
   "version": "0.4.0",
-  "keywords": [
-    "mcp",
-    "nyuchi",
-    "api",
-    "africa"
-  ]
+  "keywords": ["mcp", "nyuchi", "api", "africa"]
 }
