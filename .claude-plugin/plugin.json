@@ -10,16 +10,8 @@
   "repository": "https://github.com/nyuchi/nyuchi-plugin",
   "license": "Apache-2.0",
   "privacyPolicyUrl": "https://www.nyuchi.com/legal/privacy",
-  "keywords": [
-    "mcp",
-    "nyuchi",
-    "api",
-    "africa"
-  ],
+  "keywords": ["mcp", "nyuchi", "api", "africa"],
   "network": {
-    "hosts": [
-      "mcp.nyuchi.com",
-      "api.nyuchi.com"
-    ]
+    "hosts": ["mcp.nyuchi.com", "api.nyuchi.com"]
   }
 }
