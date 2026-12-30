@@ -1,27 +1,12 @@
 {
   "name": "nyuchi",
   "description": "The Nyuchi API for agents: the Nyuchi MCP server (search, execute, documentation, whoami, help), skills, and credential-safety hooks.",
-  "version": "0.2.4",
+  "version": "0.3.0",
   "author": { "name": "Nyuchi", "url": "https://nyuchi.com" },
   "homepage": "https://github.com/nyuchi/nyuchi-plugin",
   "repository": "https://github.com/nyuchi/nyuchi-plugin",
   "license": "Apache-2.0",
   "privacyPolicyUrl": "https://nyuchi.com/legal/privacy",
   "keywords": ["mcp", "nyuchi", "api", "africa"],
-  "network": { "hosts": ["mcp.nyuchi.com", "api.nyuchi.com"] },
-  "userConfig": {
-    "client_id": {
-      "type": "string",
-      "title": "Nyuchi client ID",
-      "default": "",
-      "description": "From an API key issued at platform.nyuchi.com. Starts with nyk_ (agent keys: nyag_)."
-    },
-    "client_secret": {
-      "type": "string",
-      "title": "Nyuchi client secret",
-      "default": "",
-      "description": "Shown once when the key is issued. Starts with nys_.",
-      "sensitive": true
-    }
-  }
+  "network": { "hosts": ["mcp.nyuchi.com", "api.nyuchi.com"] }
 }
