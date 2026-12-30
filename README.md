@@ -31,7 +31,7 @@ Add the marketplace under Customize, Plugins, Add marketplace, with
 ## Direct API developer access
 
 The API and CLI are separate from MCP. Developers who need protected direct
-API calls should follow https://api.nyuchi.com/AUTH.md. Do not configure a
+API calls should follow <https://api.nyuchi.com/AUTH.md>. Do not configure a
 developer API key in the MCP plugin.
 
 ## Skills are copies

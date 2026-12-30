@@ -1,9 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "author": {
-    "name": "Nyuchi",
-    "url": "https://nyuchi.com"
-  },
+  "author": { "name": "Nyuchi", "url": "https://nyuchi.com" },
   "description": "Nyuchi API skills and MCP tools for coding assistants.",
   "extensions": {
     "com.openai": {
@@ -22,10 +19,5 @@
   "name": "nyuchi",
   "repository": "https://github.com/nyuchi/nyuchi-plugin",
   "version": "0.3.0",
-  "keywords": [
-    "mcp",
-    "nyuchi",
-    "api",
-    "africa"
-  ]
+  "keywords": ["mcp", "nyuchi", "api", "africa"]
 }
