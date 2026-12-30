@@ -10,9 +10,9 @@ This public skill does not require a Nyuchi account, API key or MCP connection. 
 
 ## Connect the MCP
 
-Add or select the Nyuchi MCP endpoint, <https://mcp.nyuchi>.com/mcp, in the MCP client. Choose Connect or Sign in and complete the Nyuchi account OAuth flow in the browser. The client manages its own token. Never enter API keys or secrets into the MCP configuration or share credentials in chat.
+Add or select the Nyuchi MCP endpoint, <https://mcp.nyuchi.com/mcp>, in the MCP client. Choose Connect or Sign in and complete the Nyuchi account OAuth flow in the browser. The client manages its own token and refresh. ChatGPT, Claude, Codex and Gemini may support different connection flows; use the host's supported OAuth integration, not a static header. Never enter API keys or secrets into the MCP configuration or share credentials in chat.
 
-Use `whoami` to confirm the intended signed-in identity and workspace; show only relevant information. A 401 means reconnect or sign in again; a 403 means access is not authorized. Do not bypass permissions. OAuth discovery or tool discovery alone is not proof of a successful signed-in call.
+Use `whoami` to confirm the intended signed-in identity and workspace; show only relevant information. A 401 means reconnect or sign in again; a 403 means access is not authorized. Do not bypass permissions. OAuth discovery or tool discovery alone is not proof of a successful signed-in call. If discovery fails, check both <https://mcp.nyuchi.com/.well-known/oauth-protected-resource/mcp> and <https://mcp.nyuchi.com/.well-known/oauth-protected-resource> for the correct resource and authorization server; do not claim connection success or request a developer key. Public documentation is still available.
 
 ## Separate developer workflow (optional)
 
