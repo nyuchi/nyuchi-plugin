@@ -1,2 +1,3 @@
-/bin/bash: -c: line 113: syntax error near unexpected token `)'
-/bin/bash: -c: line 113: `) || fail 1 "could not reach api.nyuchi.com"'
+104496079965c4378669f1804d00dec4971d360ab64ca3cffb59d4a58baa9d43  skills/nyuchi-api/SKILL.md
+15e208f63b6be2f01a1c1770fa8aa3b23a3f87b6e44f2c3e818f14a786db8bc4  skills/nyuchi-get-started/SKILL.md
+be926b453a12f6f6d0b3a62c65abc977a705c04164b8b5c6d81f1c4cffa32ddd  skills/nyuchi-get-started/scripts/check-key.sh
